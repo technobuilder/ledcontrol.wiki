@@ -1,1 +1,25 @@
-Meeting minute contributors
+# Meeting #1 Fen 12, 2022
+
+***
+
+## Participants
+Technobuilder, Raleigh
+
+## Database
+hiewn;fwoe
+
+## Updates
+* recent 1
+* recent 2
+
+## new issues
+> issue 1
+> issue 2
+
+
+# Meeting 2, Feb 27 2022
+
+***
+
+Participants 
+Janice, Raleigh, technobuilder
