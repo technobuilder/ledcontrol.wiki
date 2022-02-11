@@ -3,10 +3,10 @@
 **Participants**
 Technobuilder, Raleigh
 
-** Database**
+**Database**
 hiewnfwoe
 
-** Updates**
+**Updates**
 * recent 1
 * recent 2
 
@@ -17,5 +17,5 @@ hiewnfwoe
 
 # Meeting 2, Feb 27 2022
 
-**Participants **
+**Participants**
 Janice, Raleigh, technobuilder
