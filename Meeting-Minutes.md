@@ -1,6 +1,6 @@
 # Meeting #1 Fen 12, 2022
 
-**Participants**
+## **Participants**
 Technobuilder, Raleigh
 
 **Database**
