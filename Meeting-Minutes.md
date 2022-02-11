@@ -20,5 +20,7 @@
 
 # Meeting 2, Feb 27 2022
 
+**-Sprint done-**
+
 **Participants**
 Janice, Raleigh, technobuilder
