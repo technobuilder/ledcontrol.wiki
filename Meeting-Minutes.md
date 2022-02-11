@@ -14,6 +14,9 @@
 * issue 1
 * issue 2
 
+**New tasks**
+* task 1
+* task 2
 
 # Meeting 2, Feb 27 2022
 
