@@ -1,1 +1,2 @@
-Welcome to the ledcontrol wiki!
+![](https://discord.com/channels/@me/807964990337712169/957086748712763445)
+
